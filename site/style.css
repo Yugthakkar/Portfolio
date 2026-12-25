@@ -154,9 +154,6 @@ h1>span:last-child b:nth-child(5){margin-right:.03em}
 .socials{display:flex;align-items:center;gap:26px}
 .socials a:hover,.source:hover{color:var(--accent)}
 .portrait{position:absolute;left:52%;right:3%;top:var(--nav);bottom:11%;display:grid;place-items:center;isolation:isolate}
-.portrait canvas{width:100%;height:100%;position:absolute;inset:0}
-.fallback{width:75%;filter:brightness(0) saturate(100%) invert(39%) sepia(91%) saturate(3339%) hue-rotate(354deg) brightness(103%)}
-.shadow{background:radial-gradient(ellipse at center,#24180c30,transparent 69%);position:absolute;top:80%;height:10%;width:73%;z-index:-1;filter:blur(6px)}
 #pieces{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.3vw}
 .project{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
 .art{display:grid;place-items:center;aspect-ratio:1.52;width:100%;overflow:hidden;border-radius:15px;background:#e8e8e0}
@@ -231,4 +228,12 @@ h1>span:last-child b:nth-child(5){margin-right:.03em}
  .portrait{top:calc(var(--nav) + 4.5vh + min(43vw,274px) + 75px)}
  .bio .row .pill{padding-inline:13px;font-size:.82rem}
  #skill-list>div{grid-template-columns:1fr;gap:5px}
+}
+
+/* The transparent character render replaces the previous floating monogram. */
+.portrait{pointer-events:none}
+.portrait .character{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center;animation:character-enter .9s cubic-bezier(.15,.8,.25,1) both}
+@keyframes character-enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:740px){
+ .portrait .character{width:100%;height:100%;max-width:480px}
 }

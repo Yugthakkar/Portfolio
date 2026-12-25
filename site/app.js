@@ -141,4 +141,3 @@ function draw(t){
  prev=t;requestAnimationFrame(draw)
 }
 requestAnimationFrame(draw)
-import('./monogram.js').catch(()=>{})

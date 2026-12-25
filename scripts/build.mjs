@@ -6,7 +6,7 @@ async function decode(dir){
  for(const entry of await readdir(dir,{withFileTypes:true})){
   const path=join(dir,entry.name)
   if(entry.isDirectory()) await decode(path)
-  else if(path.endsWith('.woff2.b64')){
+  else if(/\.(woff2|webp)\.b64$/.test(path)){
    await writeFile(path.slice(0,-4),Buffer.from(await readFile(path,'utf8'),'base64'))
    await rm(path)
   }
