@@ -1,6 +1,8 @@
 export function setupLab(){
  const root=document.documentElement
  const box=document.querySelector('#box'), contact=document.querySelector('#contact')
+ const contactArt=document.querySelector('#contact-art')
+ const compact=()=>matchMedia('(max-width:820px) and (orientation:portrait)').matches
  const words=document.querySelector('#list').textContent.split(', ')
  const buttons=[...document.querySelectorAll('[data-g]')]
  const colors=()=>Object.fromEntries(['bg','ink','accent'].map(key=>[key,getComputedStyle(contact).getPropertyValue('--'+key).trim()]))
@@ -29,7 +31,7 @@ export function setupLab(){
  }
  const showText=()=>{
   particles?.destroy()
-  particles=mountText(contact,{lines:["LET'S BUILD","INTELLIGENCE."],fontFamily:"LabGeist, Arial, sans-serif",colors:colors(),reducedMotion:paused})
+  particles=mountText(contactArt,{compact,lines:["LET'S BUILD","INTELLIGENCE."],fontFamily:"LabGeist, Arial, sans-serif",colors:colors(),reducedMotion:paused})
   contact.classList.add('active')
  }
  const nearby=new IntersectionObserver(entries=>{

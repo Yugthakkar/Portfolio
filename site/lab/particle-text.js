@@ -50,7 +50,8 @@ const rgb = (hex, out = new THREE.Vector3()) => {
 /* ------------------------------------------------------------ particle text */
 /** Draws the words on a hidden canvas and gives every particle a random filled pixel. */
 function textTargets(n, aspect, opt) {
-  const w = VIEW_H * aspect, tall = aspect < 0.95, lines = tall ? opt.tallLines : opt.lines, rand = seeded(5);
+  const compact = opt.compact?.() ?? false;
+  const w = VIEW_H * aspect, tall = compact || aspect < 0.95, lines = tall ? opt.tallLines : opt.lines, rand = seeded(5);
   const c = document.createElement("canvas"), size = 200, font = `${opt.fontWeight} ${size}px ${opt.fontFamily}`;
   let g = c.getContext("2d", { willReadFrequently: true });
   const style = () => { g.font = font; g.textBaseline = "alphabetic"; g.letterSpacing = "-8px"; };
@@ -62,10 +63,21 @@ function textTargets(n, aspect, opt) {
   lines.forEach((l, i) => g.fillText(l, 10, size * 0.78 + i * size * 0.86));
   const px = g.getImageData(0, 0, c.width, c.height).data, spots = [];
   for (let y = 0; y < c.height; y += 2) for (let x = 0; x < c.width; x += 2) if (px[(y * c.width + x) * 4 + 3] > 128) spots.push(x, y);
-  const scale = Math.min((w * 0.88) / widest, (VIEW_H * (tall ? 0.5 : 0.56)) / c.height), top = tall ? 3.1 : 2.95, out = new Float32Array(n * 3);
+  let centerX = widest / 2;
+  let scale = Math.min((w * 0.88) / widest, (VIEW_H * (tall ? 0.5 : 0.56)) / c.height), top = tall ? 3.1 : 2.95;
+  if (compact && spots.length) {
+    let minY = Infinity, maxY = -Infinity, minX = Infinity, maxX = -Infinity;
+    for (let i = 0; i < spots.length; i += 2) { minX = Math.min(minX, spots[i]); maxX = Math.max(maxX, spots[i]); minY = Math.min(minY, spots[i+1]); maxY = Math.max(maxY, spots[i+1]); }
+    // Use more vertical room in the independent mobile art area and align
+    // the bottom of the last line near the email, with a small safe inset.
+    centerX = (minX + maxX + 2) / 2;
+    scale = Math.min((w * 0.88) / Math.max(1, maxX - minX + 2), VIEW_H * 0.90 / Math.max(1, maxY - minY + 2));
+    top = (maxY + 2) * scale - VIEW_H * 0.45;
+  }
+  const out = new Float32Array(n * 3);
   for (let i = 0; i < n && spots.length; i++) {
     const k = Math.floor(rand() * (spots.length / 2)) * 2;
-    out.set([(spots[k] - widest / 2 + rand() * 2) * scale, top - (spots[k + 1] + rand() * 2) * scale, (rand() - 0.5) * 0.05], i * 3);
+    out.set([(spots[k] - centerX + rand() * 2) * scale, top - (spots[k + 1] + rand() * 2) * scale, (rand() - 0.5) * 0.05], i * 3);
   }
   return out;
 }
@@ -240,7 +252,7 @@ export function createParticleText(element, options = {}) {
     for (let i = 0; i < N; i++) cloud.set([(r() - 0.5) * VIEW_H * a * 1.5, (r() - 0.5) * 10, (r() - 0.5) * 5], i * 3);
     text = textTargets(N, a, opt);
     if (!ready || opt.reducedMotion) { pos.set(opt.reducedMotion ? text : cloud); vel.fill(0); }
-    if (wave) wave.line.visible = a >= 0.95; // no room for it on portrait screens
+    if (wave) wave.line.visible = a >= 0.95 && !(opt.compact?.() ?? false); // no room for it on portrait screens
   };
   let timer = 0;
   const resize = () => {

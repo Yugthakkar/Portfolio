@@ -48,3 +48,13 @@
 }
 .play.list-only .group,.play.list-only #shake,.play.list-only #reset{display:none}
 .play.list-only .note{position:static;clip-path:none;width:auto;height:auto;font-size:16px}
+
+/* Keep the desktop canvas full-bleed; on portrait screens size the artwork
+   separately so the email immediately follows the particle lettering. */
+#contact-art{position:absolute;inset:0;pointer-events:none}
+@media(max-width:820px) and (orientation:portrait){
+ .contact{height:auto;min-height:0;display:block;padding:0 clamp(20px,5.2vw,36px) 24px}
+ #contact-art{position:relative;inset:auto;width:calc(100% + 2 * clamp(20px,5.2vw,36px));margin-inline:calc(-1 * clamp(20px,5.2vw,36px));height:auto;aspect-ratio:100/84}
+ .contact h2{font-size:clamp(38px,16vw,115px);inset:6% 6% auto;overflow-wrap:anywhere}
+ .contact .mail{margin-top:10px}
+}
