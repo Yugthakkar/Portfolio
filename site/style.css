@@ -37,8 +37,7 @@ nav a.current:before,nav a:hover:before{transform:scale(1)}
 #index{isolation:isolate;position:relative;display:flex;align-items:center;height:max(650px,100svh);min-height:48vw;max-height:80vw;padding:var(--nav) var(--pad) calc(var(--nav) * 1.07);overflow:hidden}
 .intro{pointer-events:none;padding-top:1.3vw}
 .eyebrow{font:400 clamp(.875rem,1.09vw,1.25rem) var(--mono);letter-spacing:.065em;text-transform:uppercase;gap:14px}
-.eyebrow svg{color:var(--accent);width:clamp(24px,2.05vw,40px);height:auto;aspect-ratio:1;animation:turn 16s linear infinite}
-@keyframes turn{to{transform:rotate(360deg)}}
+.eyebrow svg{color:var(--accent);width:clamp(24px,2.05vw,40px);height:auto;aspect-ratio:1}
 h1{font-size:9.65vw;font-weight:745;letter-spacing:-.054em;line-height:.855;margin:2.32vw 0 2.6vw -.018em;width:max-content;color:var(--ink)}
 h1>span{display:block}
 h1 b{display:inline-block;font-weight:inherit;pointer-events:auto;user-select:none;touch-action:pan-y;cursor:grab;will-change:transform}
