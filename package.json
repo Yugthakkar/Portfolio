@@ -1,0 +1,1 @@
+{"name":"yug-portfolio","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","start":"npx serve dist"},"dependencies":{"three":"0.180.0","@dimforge/rapier3d-compat":"0.21.0"}}

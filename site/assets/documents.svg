@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 330">
+<defs>
+ <linearGradient id="page" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f1f1eb"/></linearGradient>
+ <linearGradient id="dark" x2=".25" y2="1"><stop stop-color="#424341"/><stop offset="1" stop-color="#151513"/></linearGradient>
+ <linearGradient id="orange" x2=".2" y2="1"><stop stop-color="#ff8741"/><stop offset="1" stop-color="#ff5016"/></linearGradient>
+ <filter id="lift" x="-60%" y="-60%" width="240%" height="240%"><feDropShadow dy="13" dx="2" stdDeviation="9" flood-opacity=".2"/></filter>
+</defs>
+<g filter="url(#lift)">
+ <rect x="134" y="68" width="158" height="201" rx="16" fill="url(#dark)" transform="rotate(-16 213 160)"/>
+ <g transform="rotate(6 243 150)">
+ <rect x="165" y="49" width="163" height="207" rx="16" fill="url(#page)" stroke="#e4e4de" stroke-width="2"/>
+ <path d="M193 86h61" stroke="#191919" stroke-width="12" stroke-linecap="round"/>
+ <path d="M193 120h105m-105 23h105m-105 23h70m-70 23h84m-84 23h50" stroke="#bdbdb8" stroke-width="8" stroke-linecap="round"/>
+ </g>
+</g>
+<g filter="url(#lift)" transform="rotate(7 328 215)">
+ <path d="M292 161h70q27 0 27 27v36q0 27-27 27h-50l-27 24 2-25q-22-3-22-26v-36q0-27 27-27" fill="url(#orange)"/>
+ <path d="M314 194c1-17 30-17 29 1 0 12-16 9-16 22" fill="none" stroke="white" stroke-width="8" stroke-linecap="round"/><circle cx="327" cy="231" r="4.7" fill="white"/>
+</g></svg>

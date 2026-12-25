@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yug Thakkar — AI Engineer</title>
+<meta name="description" content="Yug Thakkar builds AI agents and backend systems. Explore THOR, his Python coding agent harness, and his contributions to WeddingOS and LearnGeeta.">
+<meta name="theme-color" content="#f7f7f2">
+<link rel="icon" href="assets/yt.svg">
+<link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.theme||'light'}catch{}</script>
+<link rel="stylesheet" href="lab/layout.css">
+<script type="importmap">
+{"imports":{"three":"./lab/renderer.js","three/addons/":"./lab/vendor/","@dimforge/rapier3d-compat":"./lab/vendor/rapier.js"}}
+</script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+ <symbol id="half" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18" fill="currentColor"/></symbol>
+ <symbol id="bars" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+ <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+ <symbol id="spin" viewBox="0 0 40 40"><g stroke="currentColor" stroke-width="4.35" stroke-linecap="butt"><path id="rays" d="M20 0v40M0 20h40"/><use href="#rays" transform="rotate(30 20 20)"/><use href="#rays" transform="rotate(60 20 20)"/></g></symbol>
+</svg>
+<header id="header">
+ <a class="logo" href="#index" aria-label="Yug Thakkar home"><img src="assets/yt.svg" alt="YT"></a>
+ <nav id="nav"><a class="current" href="#index">Index</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#tools">Skills</a></nav>
+ <div class="head-tools">
+  <button class="icon theme" aria-label="Toggle dark mode" title="Toggle dark mode"><svg><use href="#half"/></svg></button>
+  <a class="pill primary contact-link" href="#contact">Get in touch</a>
+  <button class="icon menu" aria-expanded="false" aria-controls="nav" aria-label="Navigation"><svg><use href="#bars"/></svg></button>
+ </div>
+</header>
+<main>
+<section id="index" aria-labelledby="name">
+ <figure class="portrait" id="portrait">
+  <div class="shadow"></div>
+  <img src="assets/yt.svg" alt="" class="fallback"><canvas aria-hidden="true"></canvas>
+ </figure>
+ <div class="intro">
+   <p class="eyebrow role"><svg><use href="#spin"/></svg>AI Engineer</p>
+   <h1 id="name" aria-label="Yug Thakkar"><span>YUG</span> <span>THAKKAR<i></i></span></h1>
+   <p class="tagline">I build systems that learn.</p>
+   <p class="focusline">Currently working on <strong>harness engineering</strong></p>
+ </div>
+ <div class="hero-base">
+  <a class="scroll" href="#work"><span><svg viewBox="0 0 24 24"><path d="M12 3v17M5 13l7 7 7-7"/></svg></span>Scroll to explore</a>
+  <div class="socials"><a data-social="github">GitHub</a><a data-social="linkedin">LinkedIn</a></div>
+ </div>
+</section>
+<section id="work" class="chapter">
+ <div class="chapter-head"><h2>Selected work<span>.</span></h2><a class="pill" data-social="github">GitHub profile</a></div>
+ <div id="pieces"></div>
+</section>
+<section id="experience" class="chapter">
+ <div class="chapter-head"><h2>Experience<span>.</span></h2></div>
+ <div class="job">
+  <div class="position">
+   <div class="meta">Aug 2025 – Present · Hybrid</div>
+   <h3>AI Intern</h3>
+   <p>One Knot One</p>
+  </div>
+  <div class="job-details">
+   <p>I’ve built backend APIs, dashboards and automated workflows using PostgreSQL and MySQL. I also helped migrate data and update existing systems.</p>
+   <p>My AI work includes generating financial reports from raw data and turning 2D floor plans into 3D models. For the floor plan project, I prepare and label images for object detection with YOLO and Roboflow.</p>
+  </div>
+ </div>
+ <div class="job wedding">
+  <div class="position">
+   <div class="meta">Featured contribution</div>
+   <h3>WeddingOS</h3>
+   <a class="pill" href="https://weddingos.co.in/" target="_blank" rel="noopener noreferrer">Visit WeddingOS</a>
+  </div>
+  <div class="job-details">
+   <p>WeddingOS helps Indian wedding planners coordinate guests, RSVPs, room assignments and vendors across multiple ceremonies.</p>
+   <p>I built tools for caterers to review requests and submit quotes, and helped design the data model for event timelines. I also pitched WeddingOS to several event companies.</p>
+  </div>
+ </div>
+ <div class="job contributions">
+  <div class="position"><div class="meta">Platform contributions</div><h3>LearnGeeta</h3></div>
+  <div class="job-details">
+   <p>I contributed to Geeta Olympiad, a platform with over 40,000 users, and worked on these four sites.</p>
+   <div class="platforms">
+    <a href="https://setu.learngeeta.com/" target="_blank" rel="noopener noreferrer">Geeta Setu</a>
+    <a href="https://events.learngeeta.com/" target="_blank" rel="noopener noreferrer">LearnGeeta Events</a>
+    <a href="https://play.learngeeta.com/" target="_blank" rel="noopener noreferrer">Geeta Talent League</a>
+    <a href="https://gpteam11.com/" target="_blank" rel="noopener noreferrer">GPTeam11</a>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="about" class="chapter">
+ <div class="bio"><h2>About me<span>.</span></h2><div>
+ <p>I’m Yug Thakkar, an AI engineer and computer science student based in India. I like taking a model apart and building it back up, starting with the math.</p>
+ <p>I built THOR, my own coding agent harness, to explore how an AI model works with tools. I’m now focusing on context engineering and harness engineering, from choosing what the model sees to checking when it should stop.</p>
+ <div class="row"><a class="pill" data-social="linkedin">LinkedIn</a><a class="pill" data-social="leetcode">LeetCode</a><a class="pill" data-social="kaggle">Kaggle</a></div>
+ </div></div>
+ <div class="job education">
+  <div class="position"><div class="meta">Education · 2023 – 2027</div><h3>Parul University</h3></div>
+  <div class="job-details"><p>B.Tech. in Computer Science &amp; Engineering (AI)</p></div>
+ </div>
+</section>
+<section class="play" id="tools" aria-label="Skills and tools">
+ <div id="box" aria-hidden="true"></div>
+ <h2>Tools, subject to physics.</h2>
+ <div class="foot">
+  <div class="controls">
+   <div class="group" role="group" aria-label="Gravity, metres per second squared">
+    <button data-g="earth" aria-pressed="true">Earth <small>9.81</small></button>
+    <button data-g="moon" aria-pressed="false">Moon <small>1.62</small></button>
+    <button data-g="zero" aria-pressed="false">Zero <small>0</small></button>
+    <button data-g="reverse" aria-pressed="false">Reverse <small>&minus;9.81</small></button>
+   </div>
+   <div class="acts">
+    <button class="btn" id="shake">Shake</button>
+    <button class="btn" id="reset">Reset</button>
+    <button class="btn" id="all-skills" aria-haspopup="dialog">All skills</button>
+   </div>
+  </div>
+  <p class="note">Drag a word and let go to throw it.<br><span id="list">Python, PyTorch, Transformers, NumPy, FastAPI, Docker, Git, SQL, LLMs, AI Agents</span>.</p>
+ </div>
+</section>
+</main>
+<section class="contact" id="contact" aria-label="Contact">
+ <h2>Let's build intelligence.</h2>
+ <div class="mail"><a id="address" href="mailto:yugthakkar094@gmail.com">yugthakkar094@gmail.com</a><button id="copy-email" aria-live="polite">Copy email</button></div>
+</section>
+<footer>
+ <div class="foot-links"><a class="logo" href="#index" aria-label="Back to top"><img src="assets/yt.svg" alt="YT"></a><a data-social="github">GitHub</a><a data-social="linkedin">LinkedIn</a><button class="commands">Commands <kbd>⌘ K</kbd></button><button id="motion">Pause motion</button><a class="back" href="#index">Back to top</a></div>
+</footer>
+<dialog id="detail"><div id="modal-body"></div></dialog>
+<dialog id="palette"><div class="search"><input id="query" aria-label="Command" placeholder="Type a command…" autocomplete="off"><button class="icon close" aria-label="Close commands"><svg><use href="#cross"/></svg></button></div><div id="matches"></div></dialog>
+<div id="toast" role="status"></div>
+
+<script type="module" src="app.js"></script>
+</body></html>

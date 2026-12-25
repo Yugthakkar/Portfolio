@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 330">
+<defs>
+ <linearGradient id="rim" x2="0" y2="1"><stop stop-color="#f9f9f5"/><stop offset="1" stop-color="#a19f98"/></linearGradient>
+ <linearGradient id="mouse" x2=".8" y2="1"><stop stop-color="#686965"/><stop offset=".48" stop-color="#2e2f2d"/><stop offset=".9" stop-color="#171816"/><stop offset="1" stop-color="#30312d"/></linearGradient>
+ <filter id="shade" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#671c00" flood-opacity=".42"/></filter>
+ <g id="key"><rect width="43" height="46" rx="8" fill="#86847f"/><rect width="43" height="44" rx="8" fill="url(#rim)"/><rect x="3" y="1" width="37" height="36" rx="6" fill="#f9f8f4"/></g>
+</defs>
+<g filter="url(#shade)" transform="translate(84 123) rotate(-14)">
+ <use href="#key" x="0"/><use href="#key" x="47"/><use href="#key" x="94"/><use href="#key" x="141"/>
+ <use href="#key" x="0" y="48"/><use href="#key" x="47" y="48"/><use href="#key" x="94" y="48"/><use href="#key" x="141" y="48"/>
+ <rect x="0" y="96" width="138" height="46" rx="8" fill="url(#rim)"/><rect x="3" y="97" width="132" height="36" rx="6" fill="#f9f8f4"/><use href="#key" x="141" y="96"/>
+ <g fill="#181816" font-family="monospace" font-size="16" text-anchor="middle"><text y="25" x="21">A</text><text y="25" x="68">S</text><text y="25" x="115">D</text><text y="25" x="162">F</text><text y="72" x="21">Z</text><text y="72" x="68">X</text><text y="72" x="115">C</text><text y="72" x="162">V</text><text x="162" y="121">⌘</text></g>
+</g>
+<g filter="url(#shade)" transform="rotate(15 358 178)">
+ <rect x="311" y="92" width="101" height="164" rx="50" fill="#191917"/>
+ <rect x="311" y="85" width="101" height="165" rx="50" fill="url(#mouse)" stroke="#5b5855"/>
+ <path d="M361 86v70m-50 4q50-8 101 0" stroke="#10100f" fill="none" stroke-width="2"/>
+ <rect x="354" y="105" width="14" height="36" rx="7" fill="#111"/><rect x="357" y="108" width="8" height="27" rx="4" fill="#ff5016"/>
+</g></svg>

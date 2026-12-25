@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 330">
+<defs>
+ <linearGradient id="dark" x2=".25" y2="1"><stop stop-color="#454544"/><stop offset="1" stop-color="#141413"/></linearGradient>
+ <linearGradient id="orange" x2=".28" y2="1"><stop stop-color="#ff8246"/><stop offset=".9" stop-color="#ff5016"/></linearGradient>
+ <filter id="lift" x="-50%" y="-50%" width="210%" height="200%"><feDropShadow dy="17" stdDeviation="12" flood-opacity=".22"/></filter>
+</defs>
+<g transform="rotate(-9 183 141)" filter="url(#lift)">
+ <path d="M145 60h137a39 39 0 0 1 39 39v40a39 39 0 0 1-39 39h-97l-42 29 4-29a39 39 0 0 1-41-39V99a39 39 0 0 1 39-39" fill="url(#dark)" stroke="#50504d"/>
+ <g fill="#f7f7f2"><circle cx="164" cy="119" r="10"/><circle cx="211" cy="119" r="10"/><circle cx="258" cy="119" r="10"/></g>
+</g>
+<g transform="rotate(8 300 218)" filter="url(#lift)">
+ <path d="M245 148h111a35 35 0 0 1 35 35v35a35 35 0 0 1-35 35l4 28-42-28h-73a35 35 0 0 1-35-35v-35a35 35 0 0 1 35-35" fill="url(#orange)" stroke="#ff9960"/>
+ <path d="M277 199l16 16 30-32" fill="none" stroke-width="11" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
